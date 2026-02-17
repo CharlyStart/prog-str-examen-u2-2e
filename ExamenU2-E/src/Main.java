@@ -35,6 +35,7 @@ public class Main {
         System.out.println("Bajas: " + bajas);
         System.out.println("Normales: " + normales);
         System.out.println("Altas: " + altas);
-        System.out.println("Alerta crítica: " + (alerta ? "SÍ" : "NO"));
+        //Notificar si hubo alerta critica
+
     }
 }
