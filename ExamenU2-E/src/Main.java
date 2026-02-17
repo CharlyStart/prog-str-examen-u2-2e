@@ -5,11 +5,17 @@ public class Main {
         Scanner sc = new Scanner(System.in);
         //declaracion de variables
         boolean alerta = false;
+        double t;
 
         while (true) {
-            System.out.print("Temperatura (-999 para terminar): ");
-            double t = sc.nextDouble();
+            System.out.print("Ingresa la temperatura (-999 para terminar): ");
+            t = sc.nextDouble();
             //Validacion de t == -999 entonces break
+            if (Scanner.hasNextDouble()){
+
+            }else {
+                System.out.println("Valor invalido tiene que llevar decimales");
+            }
 
             if (!U2Service.esRangoValido(t)) {
                 System.out.println("Lectura fuera de rango");
